@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Canon EOS 1100D: USB VID 0x04A9 (1193), PID 0x3217 (12823) -->
+    <usb-device vendor-id="1193" product-id="12823" />
+</resources>

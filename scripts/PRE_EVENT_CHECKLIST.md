@@ -1,0 +1,23 @@
+# Pre-event checklist
+
+- Canon EOS 1100D Auto power off = Disable.
+- SD card terpasang dan ruang kosong cukup.
+- Baterai Canon / dummy battery stabil.
+- USB cable Canon tidak longgar.
+- Powered OTG hub dites sambil Xiaomi Pad 6 dicas.
+- Xiaomi Pad 6 mode Battery Saver mati.
+- Screen timeout tidak mengganggu (app KEEP_SCREEN_ON).
+- Epson L8050 satu jaringan dengan tablet.
+- Kertas 4R cukup.
+- Tinta cukup.
+- Settings → Test Camera berhasil.
+- Settings → Test Koneksi printer berhasil.
+- Settings → Test Print menghasilkan ukuran/orientasi yang benar.
+- Google Drive login benar.
+- Parent folder benar.
+- Lakukan 20–30 session penuh tanpa restart app.
+- Cabut/pasang kamera sekali lalu test recovery.
+- Matikan Wi-Fi/internet ketika satu session berjalan: capture + print harus tetap jalan; upload pending.
+- Nyalakan internet kembali dan cek pending upload masuk Drive.
+- Simulasikan retake pada foto 1 sampai 6.
+- Cek setiap session Drive berisi tepat 7 JPG.

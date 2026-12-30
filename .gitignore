@@ -1,0 +1,20 @@
+.dart_tool/
+.packages
+.pub/
+build/
+android/.gradle/
+android/local.properties
+*.iml
+.idea/
+.vscode/
+.DS_Store
+flutter_*.png
+
+# Portfolio Sanitized Ignores
+.env
+.env.*
+node_modules/
+build/
+.dart_tool/
+*.apk
+*.sqlite*
